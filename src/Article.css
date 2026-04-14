@@ -1,0 +1,103 @@
+.Articl_container{
+  margin: 100px auto 4rem auto;
+  padding: 0 1.5rem;
+  max-width: 1280px;   
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.Articl_hero{
+    max-width: 733px;
+    width: 100%;
+    margin: 0;
+}
+
+.Articl_hero h2{ 
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+}
+
+.Articl_hero p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.6;
+}
+
+.img_container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 40px auto;
+}
+
+.img_container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.Articl_content{
+    margin: 40px auto;
+    text-align: left;
+    width: 100%;
+    max-width: 842px;
+}
+
+.Articl_content p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.images_fl{
+    display: flex;
+    width: 100%;
+    max-width: 1280px;
+    margin: 40px auto;
+    gap: 32px;
+}
+
+.images_fl img {
+    width: 100%;
+    height: auto;
+    flex: 1;
+    min-width: 0;
+    border-radius: 8px;
+}
+
+.Article_cards{
+    display: flex;
+    gap: 32px;
+    margin-top: 60px;
+}
+
+/* Mobile Responsive - Optimized for Samsung S20 Ultra (412px) */
+@media (max-width: 768px) {
+    .Articl_container {
+        margin-top: 80px;
+        padding: 0 20px;
+    }
+
+    .Articl_hero h2 {
+        font-size: 36px;
+    }
+
+    .Articl_hero p, 
+    .Articl_content p {
+        font-size: 18px;
+    }
+
+    .images_fl {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Article_cards {
+        flex-direction: column;
+        gap: 40px;
+    }
+}

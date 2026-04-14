@@ -1,0 +1,205 @@
+/* Layout Container */
+.home-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Typography & Reusable Headings */
+.hero-title, .section-heading {
+  font-size: 3rem; /* text-5xl */
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.hero-subtitle {
+  margin: 1rem 0;
+  font-size: 1.125rem;
+}
+
+/* Sections */
+.hero-section {
+  margin-top: 134px;
+}
+
+.hero-image-container {
+  margin-top: 5rem; /* mt-20 */
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1280px;
+  height: 640px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Flexible Grids */
+.cards-grid-row, 
+.split-feature-section, 
+.cards-large-grid {
+  display: flex;
+  gap: 1rem;
+  margin-top: 5rem;
+}
+
+.testimonials-grid {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 2.5rem;
+}
+
+.cta-footer-section {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Aside Content */
+.feature-text-content {
+  flex: 1;
+}
+
+.feature-image-content {
+  flex: 1;
+}
+
+.feature-image {
+  width: 640px;
+  height: 418px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.btn-primary {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #E6E6E6;
+  color: #000000;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+  .home-container {
+    padding: 0 1rem;
+    overflow-x: hidden;
+  }
+
+  /* Typography */
+  .hero-title, .section-heading {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 1rem 0;
+  }
+
+  .hero-subtitle, #landing-para {
+    font-size: 1rem !important;
+    margin-bottom: 1.5rem;
+    width: 100% !important; /* Override fixed widths from App.css or elsewhere */
+    height: auto !important;
+  }
+
+  /* Sections */
+  .hero-section {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .hero-image-container {
+    margin-top: 2rem;
+  }
+
+  .hero-image {
+    height: 250px;
+    width: 100%;
+    object-position: center;
+  }
+
+  /* Flexible Grids - Stack them vertically */
+  .cards-grid-row, 
+  .split-feature-section, 
+  .cards-large-grid,
+  .testimonials-grid,
+  .cta-footer-section {
+    flex-direction: column !important; /* Force stacking */
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  /* Card Component Overrides */
+  .card img, .card2 img, .card3 img {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100%;
+  }
+
+  .card, .card2, .card3 {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .card3 {
+    margin: 1rem 0 !important;
+  }
+
+  /* Aside Content */
+  .feature-image {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Buttons */
+  .button-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .btn {
+    width: 100%;
+    font-size: 1.125rem;
+    padding: 0.75rem;
+    display: block;
+    text-align: center;
+  }
+
+  /* Testimonials */
+  .nameTag {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .cta-footer-section {
+    text-align: center;
+    align-items: center;
+    padding-bottom: 3rem;
+  }
+}

@@ -1,0 +1,75 @@
+.nav-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2.5rem; /* px-10 (2.5rem) py-6 (1.5rem) */
+  z-index: 20;
+  background-color: transparent;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+  color: black;
+}
+.white-nav {
+    color: white;
+}
+.logo-link {
+  text-decoration: none;
+  color: inherit;
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem; /* Adds spacing between links */
+  font-weight: 600;
+}
+
+.nav-item {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s;
+}
+
+.nav-item:hover {
+  opacity: 0.7;
+}
+
+/* Optional: styling for the Sidebar if it's meant to be a menu */
+.sidebar {
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive Adjustments for S20 Ultra and Mobile Devices */
+@media (max-width: 500px) {
+  .nav-container {
+    padding: 1rem 1.5rem;
+    flex-direction: column; /* Stack logo and links for mobile */
+    gap: 1rem;
+    position: relative; /* Changing from absolute for better stacking on mobile */
+    background-color: rgba(0, 0, 0, 0.05); /* Subtle background for visibility */
+  }
+
+  .logo-link {
+    font-size: 1.75rem; /* Scaled down logo */
+  }
+
+  .nav-links {
+    gap: 1rem; /* Reduced gap between links */
+    flex-wrap: wrap; /* Allow links to wrap if screen is very narrow */
+    justify-content: center;
+    width: 100%;
+  }
+
+  .nav-item {
+    font-size: 0.9rem; /* Slightly smaller text for links */
+    padding: 0.5rem; /* Better tap target */
+  }
+  .white-nav{
+    color: black;
+  }
+}

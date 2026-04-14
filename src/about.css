@@ -1,0 +1,129 @@
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 134px auto 1rem auto;
+  padding: 0 1rem;
+  max-width: 1280px;
+}
+
+.about-content {
+  width: 650px;
+}
+
+.about-title {
+  font-size: 3rem; /* text-5xl */
+  font-weight: 700;
+}
+
+.about-subheading {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 150%;
+  opacity: 0.5;
+  margin-top: 2.5rem; /* mt-10 */
+}
+
+.about-body {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 150%;
+  margin-top: 2.5rem;
+}
+
+/* Contact Section */
+.contact-section {
+  margin-top: 5rem; /* mt-20 */
+}
+
+.contact-title {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 700;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-input {
+  border: 1px solid #d1d5db;
+  width: 626px;
+  height: 40px; /* Slightly increased for better UX */
+  padding: 0 0.5rem;
+  border-radius: 4px;
+}
+
+.form-textarea {
+  border: 1px solid #d1d5db;
+  width: 626px;
+  height: 162px;
+  padding: 0.5rem;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.submit-btn {
+  width: fit-content;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border: none;
+  margin-top: 1rem;
+}
+
+/* Image Styling */
+.about-image {
+  width: 508px;
+  height: 657px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+/* Responsive Adjustments for S20 Ultra and Mobile Devices */
+@media (max-width: 500px) {
+  .about-container {
+    flex-direction: column-reverse; /* Put image on top for mobile */
+    margin-top: 60px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-content, .about-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .about-title {
+    font-size: 2.25rem !important;
+  }
+
+  .about-subheading, .about-body {
+    font-size: 1.125rem !important;
+    margin-top: 1.5rem !important;
+  }
+
+  .form-input, .form-textarea {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .submit-btn {
+    width: 100% !important;
+    font-size: 1.25rem !important;
+  }
+
+  .contact-section {
+    margin-top: 3rem !important;
+  }
+}

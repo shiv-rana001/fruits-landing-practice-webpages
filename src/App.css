@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+}
+
+.sidebar{
+    display: flex;
+    gap: 50px;
+    margin: 10px;
+    font-size: 25px;
+}
+
+.container{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    height: auto; /* Changed from 80vh for better responsiveness */
+    min-height: 80vh;
+}
+
+#landing-para, #landing_para {
+    max-width: 100%;
+    width: 844px; /* Maintain desktop width but add max-width for mobile */
+    min-height: 72px;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+/* Responsive Adjustments for Mobile Viewports */
+@media screen and (max-width: 768px) {
+    .nav_container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .sidebar {
+        gap: 20px;
+        font-size: 18px;
+    }
+
+    #landing-para, #landing_para {
+        width: 100%;
+        font-size: 1.125rem;
+    }
+}

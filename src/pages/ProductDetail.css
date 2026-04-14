@@ -1,0 +1,167 @@
+.produc_container {
+    margin: 100px auto 4rem auto;
+    padding: 0 1.5rem;
+    max-width: 1280px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.prod_details {
+    display: flex;
+    gap: 40px;
+}
+
+.prod_details img {
+    max-width: 625px;
+    height: 613px;
+}
+
+.pro_price {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 515px;
+    height: 376px;
+}
+
+.pro_price h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.pro_price p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.6;
+}
+
+.pro_price b {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.pro_price button {
+    width: 100%;
+    height: 48px;
+    background-color: #000;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    border-radius: 8px;
+}
+
+.related_title{
+    margin-top: 30px;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.sub_heading {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.6;
+}
+
+.desc {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.6;
+}
+
+.text_box {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.6;
+}
+
+.related_cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 30px;
+}
+
+/* Responsiveness for Mobile and Tablet */
+@media screen and (max-width: 768px) {
+    .produc_container {
+        margin: 60px auto 2rem auto;
+        padding: 0 1.25rem;
+    }
+
+    .prod_details {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .prod_details img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+
+    .pro_price {
+        width: 100%;
+        height: auto;
+        gap: 12px;
+    }
+
+    .pro_price h2 {
+        font-size: 32px;
+    }
+
+    .sub_heading {
+        font-size: 20px;
+    }
+
+    .desc {
+        font-size: 18px;
+    }
+
+    .related_cards {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .related_title {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+}
+
+/* Specific optimization for Samsung S20 Ultra and smaller mobile */
+@media screen and (max-width: 412px) {
+    .produc_container {
+        margin-top: 40px;
+    }
+
+    .pro_price h2 {
+        font-size: 28px;
+    }
+
+    .related_cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .related_title {
+        font-size: 24px;
+        margin-top: 30px;
+    }
+
+    .pro_price button {
+        height: 54px; /* Larger tap target for mobile */
+        font-size: 18px;
+    }
+}
