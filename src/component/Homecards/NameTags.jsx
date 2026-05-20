@@ -4,7 +4,7 @@ const NameTags = (props) => {
     return (
         <div className='border-[1px] border-gray-300'>
             <h1 className='text-[24px] font-[500] line'>{props.title}</h1>
-            <div className='nameTag flex'>
+            <div className='nameTag flex gap-2'>
                 <aside className=''>
                     <img src={props.image} alt="" className='w-[45px] h-[45px] rounded-[8px] opacity-100' />
                 </aside>
