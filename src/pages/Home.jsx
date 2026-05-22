@@ -5,6 +5,17 @@ import Card2 from '../component/Homecards/Card2';
 import Card3 from '../component/Homecards/Card3';
 import NameTags from '../component/Homecards/NameTags';
 
+// Image imports
+import heroImage from '../images/Hero Image.jpg';
+import imagePng from '../images/Image.png';
+import image1Png from '../images/Image (1).png';
+import image2Png from '../images/Image (2).png';
+import image3Png from '../images/Image (3).png';
+import image4Png from '../images/Image (4).png';
+import avatarPng from '../images/Avatar.png';
+import avatar1Png from '../images/Avatar (1).png';
+import avatar2Png from '../images/Avatar (2).png';
+
 const Home = () => {
   return (
     <div className='home-container'>
@@ -18,13 +29,13 @@ const Home = () => {
       </section>
 
       <section className='hero-image-container'>
-        <img src="src/images/Hero Image.jpg" alt="Hero" className='hero-image' />
+        <img src={heroImage} alt="Hero" className='hero-image' />
       </section>
 
       <section className='cards-grid-row'>
-        <Cards image="src/images/Image.png" title="Card 1" description="Description 1" />
-        <Cards image="src/images/Image (1).png" title="Card 1" description="Description 1" />
-        <Cards image="src/images/Image (2).png" title="Card 1" description="Description 1" />
+        <Cards image={imagePng} title="Card 1" description="Description 1" />
+        <Cards image={image1Png} title="Card 1" description="Description 1" />
+        <Cards image={image2Png} title="Card 1" description="Description 1" />
       </section>
 
       <section className='split-feature-section'>
@@ -39,21 +50,21 @@ const Home = () => {
           </div>
         </aside>
         <aside className='feature-image-content'>
-          <img src="src/images/Image (3).png" alt="Feature" className='feature-image' />
+          <img src={image3Png} alt="Feature" className='feature-image' />
         </aside>
       </section>
 
       <section className='cards-large-grid'>
-        <Card3 image="src/images/Image (2).png" title="Subheading" description="Body text for whatever you’d like to add more to the subheading" />
-        <Card3 image="src/images/Image (4).png" title="Subheading" description="Body text for whatever you’d like to expand on the main point" />
+        <Card3 image={image2Png} title="Subheading" description="Body text for whatever you’d like to add more to the subheading" />
+        <Card3 image={image4Png} title="Subheading" description="Body text for whatever you’d like to expand on the main point" />
       </section>
 
       <section className='testimonials-section'>
         <h2 className='section-heading'>Section Heading</h2>
         <div className='testimonials-grid'>
-          <NameTags name="Name" description="Description" title="“A terrific piece of praise”" image="src/images/Avatar.png" />
-          <NameTags name="Name" description="Description" title="“A fantastic bit of feedback”" image="src/images/Avatar (1).png" />
-          <NameTags name="Name" description="Description" title="“A genuinely glowing review”" image="src/images/Avatar (2).png" />
+          <NameTags name="Name" description="Description" title="“A terrific piece of praise”" image={avatarPng} />
+          <NameTags name="Name" description="Description" title="“A fantastic bit of feedback”" image={avatar1Png} />
+          <NameTags name="Name" description="Description" title="“A genuinely glowing review”" image={avatar2Png} />
         </div>
       </section>
 
