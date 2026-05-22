@@ -1,5 +1,6 @@
 import React from 'react';
 import '../about.css';
+import profileImage from '../images/Pasted image (3).png';
 
 const About = () => {
   return (
@@ -48,7 +49,7 @@ const About = () => {
       </aside>
 
       <section className='about-image-wrapper'>
-        <img src="src/images/Pasted image (3).png" alt="Profile" className='about-image' />
+        <img src={profileImage} alt="Profile" className='about-image' />
       </section>
     </div>
   );
