@@ -6,7 +6,7 @@ import { useTheme } from './ThemeContext'
 const Navbar = () => {
   const location = useLocation();
   const isShopPage = location.pathname === "/shop";
-  const { themeData, toggleTheme } = useTheme();
+  const { ThemeData, toggleTheme } = useTheme();
   return (
     <nav className={`nav-container ${isShopPage ? 'white-nav' : ''}`}>
       <div className='nav-logo'>
@@ -24,7 +24,7 @@ const Navbar = () => {
             aria-label="Toggle Theme"
             style={{ cursor: 'pointer', background: 'none', border: 'none', fontSize: '1.5rem' }}
           >
-            {themeData === 'light' ? '☾' : '☀'}
+            {ThemeData === 'light' ? '\u263E' : '\u2600'}
           </button>
         </div>
       </div>
