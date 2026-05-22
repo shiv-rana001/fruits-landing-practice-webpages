@@ -28,7 +28,7 @@
 
 .hero-image {
   width: 100%;
-  max-width: 1280px;
+  max-width: 100%;
   height: 640px;
   object-fit: cover;
   border-radius: 8px;
@@ -66,8 +66,9 @@
 }
 
 .feature-image {
-  width: 640px;
-  height: 418px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 418;
   border-radius: 8px;
   object-fit: cover;
 }
@@ -201,5 +202,37 @@
     text-align: center;
     align-items: center;
     padding-bottom: 3rem;
+  }
+}
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+  .home-container {
+    max-width: 1400px;
+  }
+}
+
+/* Ultra-Wide/1920px Screens and up */
+@media (min-width: 1920px) {
+  .home-container {
+    max-width: 1600px;
+  }
+
+  .hero-title, .section-heading {
+    font-size: 3.75rem;
+  }
+
+  .hero-subtitle, #landing-para, #landing_para {
+    font-size: 1.35rem !important;
+  }
+
+  .hero-image {
+    height: 720px;
+  }
+
+  .cards-grid-row, 
+  .split-feature-section, 
+  .cards-large-grid {
+    gap: 2rem;
   }
 }

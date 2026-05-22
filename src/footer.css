@@ -75,3 +75,17 @@
     margin: 0.5rem 0;
   }
 }
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+  .footer-container {
+    max-width: 1400px;
+  }
+}
+
+/* Ultra-Wide/1920px Screens and up */
+@media (min-width: 1920px) {
+  .footer-container {
+    max-width: 1600px;
+  }
+}

@@ -1,7 +1,32 @@
+/* ==========================================================================
+   1. THEME CONFIGURATION (CSS VARIABLES)
+   ========================================================================== */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --text-main: #333333;
+  --text-muted: rgba(51, 51, 51, 0.6);
+  --transition-speed: 0.3s;
+}
+
+/* Switches color states automatically when body element changes to dark */
+body.dark {
+  --bg-primary: #121212;
+  --bg-secondary: #1e1e1e;
+  --text-main: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.6);
+}
+
+/* ==========================================================================
+   2. CORE PAGE SETUP & HERO SECTION
+   ========================================================================== */
 .shop-page-wrapper {
   margin: 0;
   padding: 0;
   width: 100%;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
 }
 
 .shop-hero {
@@ -17,17 +42,16 @@
   background-size: cover;
   background-position: center;
   text-align: center;
-  color: white;
+  color: white; /* Stays crisp white against the image backdrop overlay */
 }
 
-.shop-hero h2{
+.shop-hero h2 {
   font-size: 3rem;
   font-weight: 700;
   margin: 1rem 0;
-  font-weight: bold;
 }
 
-.shop-hero p{
+.shop-hero p {
   font-size: 20px;
   font-weight: normal;
   line-height: 150%;
@@ -35,92 +59,151 @@
   margin-bottom: 20px;
 }
 
+/* ==========================================================================
+   3. ADAPTIVE CONTENT BLOCKS
+   ========================================================================== */
 .shop-content {
   display: flex;
   justify-content: space-around;
   padding: 4rem 2rem;
   max-width: 1280px;
   margin: 0 auto;
-  background-color: white;
+  background-color: var(--bg-secondary);
   gap: 40px;
+  transition: background-color var(--transition-speed) ease;
 }
 
 .heading_aside {
-  width: 29vw;
+  width: 35%;
+  max-width: 450px;
   margin-top: 35px;
   padding-left: 5px;
 }
 
-.heading_aside h2 {
+.image_aside {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image_aside img {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.heading_aside h2, 
+.watermelon_text h2, 
+.fruits_grid h2, 
+.details h2 {
   font-size: 3rem;
   font-weight: 700;
   margin: 1rem 0;
-  font-weight: bold;
+  color: var(--text-main);
+  transition: color var(--transition-speed) ease;
 }
 
-.heading_aside p {
+.heading_aside p, 
+.watermelon_text p {
   font-size: 20px;
   font-weight: normal;
   line-height: 150%;
-  opacity: 50%;
+  color: var(--text-muted);
+  transition: color var(--transition-speed) ease;
 }
 
 .watermelon {
   display: flex;
   justify-content: space-around;
+  align-items: center;
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: var(--bg-secondary);
+  gap: 40px;
+  transition: background-color var(--transition-speed) ease;
+}
+
+.watermelon_img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.watermelon_img img {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 .watermelon_text {
-  width: 29vw;
+  width: 35%;
+  max-width: 450px;
   margin-top: 35px;
   padding-right: 5px;
 }
 
-.watermelon_text h2 {
-  font-size: 3rem;
-  font-weight: 700;
-  margin: 1rem 0;
-  font-weight: bold;
-}
-
-.watermelon_text p {
-  font-size: 20px;
-  font-weight: normal;
-  line-height: 150%;
-  opacity: 50%;
-}
-
-.fruits_grid h2 {
-  font-size: 3rem;
-  font-weight: 700;
-  margin-top: 1rem;
-  margin-left: 80px;
-  font-weight: bold;
+/* ==========================================================================
+   4. FRUIT GRIDS & DETAIL CONTAINER LAYOUTS
+   ========================================================================== */
+.fruits_grid {
+  max-width: 1280px;
+  margin: 5rem auto 0 auto;
+  padding: 0 2rem;
 }
 
 .group_grid {
   margin-top: 30px;
-  margin-left: 60px;
   display: flex;
-  justify-content: space-around;
-  gap: 5px;
+  justify-content: space-between;
+  gap: 20px;
 }
-.details{
-  margin-top: 30px;
-  margin-left: 80px;
+
+.guava_img {
+  flex: 1.4;
 }
-.details h2{
-  font-size: 3rem;
-  font-weight: 700;
-  font-weight: bold;
+
+.guava_cards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.details {
+  max-width: 1280px;
+  margin: 5rem auto 0 auto;
+  padding: 0 2rem 5rem 2rem;
+}
+
+.details h2 {
   padding-bottom: 30px;
 }
-.detail_group{
+
+.card_left, .card_right {
+  flex: 1;
+}
+
+.detail_group {
   display: flex;
   justify-content: space-around;
   gap: 15px;
 }
 
+/* Ensures children text scopes inside dynamic sub-cards adapt automatically */
+body.dark .guava_cards,
+body.dark .detail_group,
+body.dark .group_grid {
+  color: var(--text-main);
+}
+
+/* ==========================================================================
+   5. RESPONSIVE QUERIES
+   ========================================================================== */
 @media (max-width: 500px) {
   .shop-hero {
     height: 50vh; 
@@ -175,11 +258,45 @@
     gap: 1.5rem;
   }
 
-  .shop-hero button{
+  .shop-hero button {
     width: 30%;
   }
 
-  .details{
+  .details {
     margin-left: 5px;
+  }
+}
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+  .shop-content,
+  .watermelon,
+  .fruits_grid,
+  .details {
+    max-width: 1400px;
+  }
+}
+
+/* Ultra-Wide (1920px and up) */
+@media (min-width: 1920px) {
+  .shop-content,
+  .watermelon,
+  .fruits_grid,
+  .details {
+    max-width: 1600px;
+  }
+
+  .shop-hero h2,
+  .heading_aside h2,
+  .watermelon_text h2,
+  .fruits_grid h2,
+  .details h2 {
+    font-size: 3.75rem;
+  }
+
+  .shop-hero p,
+  .heading_aside p,
+  .watermelon_text p {
+    font-size: 22px;
   }
 }

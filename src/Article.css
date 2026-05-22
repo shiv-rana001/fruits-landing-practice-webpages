@@ -1,5 +1,5 @@
 .Articl_container{
-  margin: 100px auto 4rem auto;
+  margin: 150px auto 4rem auto;
   padding: 0 1.5rem;
   max-width: 1280px;   
   width: 100%;
@@ -99,5 +99,36 @@
     .Article_cards {
         flex-direction: column;
         gap: 40px;
+    }
+}
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+    .Articl_container,
+    .img_container,
+    .images_fl {
+        max-width: 1400px;
+    }
+}
+
+/* Ultra-Wide/1920px Screens and up */
+@media (min-width: 1920px) {
+    .Articl_container,
+    .img_container,
+    .images_fl {
+        max-width: 1600px;
+    }
+
+    .Articl_hero h2 {
+        font-size: 72px;
+    }
+
+    .Articl_hero p, 
+    .Articl_content p {
+        font-size: 22px;
+    }
+
+    .Article_cards {
+        gap: 48px;
     }
 }

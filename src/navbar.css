@@ -1,8 +1,27 @@
+/* Light Mode (Default) */
+body.light .nav-item,
+body.light .logo-link {
+  color: #333333; /* Dark gray text for light background */
+}
+
+/* Dark Mode */
+body.dark .nav-item,
+body.dark .logo-link {
+  color: #ffffff; /* Crisp white text for dark background */
+}
+
+/* Smooth transition when switching themes */
+.nav-item, .logo-link {
+  transition: color 0.3s ease;
+}
+
 .nav-container {
   position: absolute;
   top: 0;
-  left: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
+  max-width: 1280px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -12,13 +31,26 @@
   box-sizing: border-box; /* Ensures padding doesn't break width */
   color: black;
 }
+
+@media (min-width: 1440px) {
+  .nav-container {
+    max-width: 1440px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .nav-container {
+    max-width: 1600px;
+    padding: 2rem 2.5rem;
+  }
+}
 .white-nav {
     color: white;
 }
 .logo-link {
   text-decoration: none;
   color: inherit;
-  font-size: 2.25rem; /* text-4xl */
+  font-size: 3rem;
   font-weight: 700;
 }
 
@@ -26,6 +58,7 @@
   display: flex;
   gap: 2rem; /* Adds spacing between links */
   font-weight: 600;
+  font-size: 25px;
 }
 
 .nav-item {

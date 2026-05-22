@@ -1,5 +1,5 @@
 .produc_container {
-    margin: 100px auto 4rem auto;
+    margin: 150px auto 4rem auto;
     padding: 0 1.5rem;
     max-width: 1280px;
     width: 100%;
@@ -12,16 +12,20 @@
 }
 
 .prod_details img {
+    width: 100%;
     max-width: 625px;
-    height: 613px;
+    height: auto;
+    aspect-ratio: 625 / 613;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 .pro_price {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: 515px;
-    height: 376px;
+    width: 100%;
+    max-width: 515px;
 }
 
 .pro_price h2 {
@@ -87,8 +91,15 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
-    gap: 10px;
+    gap: 20px;
     margin-top: 30px;
+}
+.related_cards img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 /* Responsiveness for Mobile and Tablet */
@@ -163,5 +174,35 @@
     .pro_price button {
         height: 54px; /* Larger tap target for mobile */
         font-size: 18px;
+    }
+}
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+    .produc_container {
+        max-width: 1400px;
+    }
+}
+
+/* Ultra-Wide/1920px Screens and up */
+@media (min-width: 1920px) {
+    .produc_container {
+        max-width: 1600px;
+    }
+
+    .pro_price h2 {
+        font-size: 56px;
+    }
+
+    .pro_price p, .desc {
+        font-size: 22px;
+    }
+
+    .related_title {
+        font-size: 38px;
+    }
+
+    .related_cards {
+        gap: 30px;
     }
 }

@@ -44,11 +44,11 @@ const Shop = () => {
         <h2>Section heading</h2>
         <div className='group_grid'>
           <aside className='guava_img'>
-            <GuvavaCard image="src/images/Image (7).png" imgClass="w-[735px] h-[735px]" title="Featured product" description="Description of featured product" price="$10.99" />
+            <GuvavaCard image="src/images/Image (7).png" imgClass="w-full aspect-square" title="Featured product" description="Description of featured product" price="$10.99" />
           </aside>
           <aside className='guava_cards'>
-            <GuvavaCard image="src/images/Image (8).png" imgClass="w-[515px] h-[283.5px]" title="Featured product" description="Description of featured product" price="$10.99" />
-            <GuvavaCard image="src/images/Image (9).png" imgClass="w-[515px] h-[283.5px]" title="Featured product" description="Description of featured product" price="$10.99" />
+            <GuvavaCard image="src/images/Image (8).png" imgClass="w-full aspect-[515/283.5]" title="Featured product" description="Description of featured product" price="$10.99" />
+            <GuvavaCard image="src/images/Image (9).png" imgClass="w-full aspect-[515/283.5]" title="Featured product" description="Description of featured product" price="$10.99" />
           </aside>
         </div>
       </section>

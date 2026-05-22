@@ -4,10 +4,12 @@
   margin: 134px auto 1rem auto;
   padding: 0 1rem;
   max-width: 1280px;
+  gap: 4rem;
 }
 
 .about-content {
-  width: 650px;
+  flex: 1.2;
+  max-width: 750px;
 }
 
 .about-title {
@@ -55,7 +57,8 @@
 
 .form-input {
   border: 1px solid #d1d5db;
-  width: 626px;
+  width: 100%;
+  max-width: 650px;
   height: 40px; /* Slightly increased for better UX */
   padding: 0 0.5rem;
   border-radius: 4px;
@@ -63,7 +66,8 @@
 
 .form-textarea {
   border: 1px solid #d1d5db;
-  width: 626px;
+  width: 100%;
+  max-width: 650px;
   height: 162px;
   padding: 0.5rem;
   border-radius: 4px;
@@ -85,8 +89,10 @@
 
 /* Image Styling */
 .about-image {
-  width: 508px;
-  height: 657px;
+  width: 100%;
+  max-width: 558px;
+  height: auto;
+  aspect-ratio: 508 / 657;
   border-radius: 8px;
   object-fit: cover;
 }
@@ -125,5 +131,27 @@
 
   .contact-section {
     margin-top: 3rem !important;
+  }
+}
+
+/* Large Screens (1440px and up) */
+@media (min-width: 1440px) {
+  .about-container {
+    max-width: 1400px;
+  }
+}
+
+/* Ultra-Wide/1920px Screens and up */
+@media (min-width: 1920px) {
+  .about-container {
+    max-width: 1600px;
+  }
+  
+  .about-title {
+    font-size: 3.75rem;
+  }
+
+  .about-subheading, .about-body {
+    font-size: 22px;
   }
 }

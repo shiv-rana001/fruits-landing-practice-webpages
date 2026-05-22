@@ -1,11 +1,12 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import '../navbar.css'
+import { useTheme } from './ThemeContext'
 
 const Navbar = () => {
   const location = useLocation();
   const isShopPage = location.pathname === "/shop";
-
+  const { themeData, toggleTheme } = useTheme();
   return (
     <nav className={`nav-container ${isShopPage ? 'white-nav' : ''}`}>
       <div className='nav-logo'>
@@ -16,7 +17,18 @@ const Navbar = () => {
         <Link to="/shop" className='nav-item'>Shop</Link>
         <Link to="/productdetail" className='nav-item'>Product Details</Link>
         <Link to="/about" className='nav-item'>About</Link>
+        <div className="theme-toggle-container">
+          <button
+            id="theme-toggle"
+            onClick={toggleTheme}
+            aria-label="Toggle Theme"
+            style={{ cursor: 'pointer', background: 'none', border: 'none', fontSize: '1.5rem' }}
+          >
+            {themeData === 'light' ? '☾' : '☀'}
+          </button>
+        </div>
       </div>
+
     </nav>
   )
 }

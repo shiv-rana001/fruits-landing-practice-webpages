@@ -7,7 +7,6 @@ import ProductDetail from './pages/ProductDetail'
 import About from './pages/About'
 import Home from './pages/Home'
 import Footer from './component/Footer'
-
 function App() {
   return (
     <>
